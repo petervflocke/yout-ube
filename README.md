@@ -8,8 +8,8 @@ When clicked:
 3. If conversion is valid, it opens a new tab with the converted URL.
 
 Example:
-- Input: `https://www.youtube.com/watch?v=RnRWQKSk4ow`
-- Output: `https://www.yout-ube.com/watch?v=RnRWQKSk4ow`
+- Input: `https://www.youtube.com/watch?v=RnRWQ---`
+- Output: `https://www.yout-ube.com/watch?v=RnRWQ---`
 
 ## Project tree
 
