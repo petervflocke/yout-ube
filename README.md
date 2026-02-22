@@ -3,8 +3,9 @@
 A minimal Chrome extension that adds a toolbar button.
 
 When clicked:
-1. It checks whether the current tab URL is a valid YouTube watch URL (must contain `youtube` host and `/watch`).
-2. If valid, it opens a new tab using the same URL but with `yout-ube.com` as the host.
+1. It tries to convert the current tab URL to a `yout-ube.com` watch URL.
+2. Conversion succeeds only for valid YouTube watch URLs (`youtube.com`/`www.youtube.com`, path `/watch`, with `v` query param).
+3. If conversion is valid, it opens a new tab with the converted URL.
 
 Example:
 - Input: `https://www.youtube.com/watch?v=RnRWQKSk4ow`
@@ -22,8 +23,7 @@ Example:
 ├── manifest.json
 ├── README.md
 └── src/
-    ├── background.js
-    └── url.js
+    └── background.js
 ```
 
 ## Load in Chrome
@@ -38,4 +38,6 @@ Example:
 - Valid URLs include:
   - `https://www.youtube.com/watch?v=...`
   - `https://youtube.com/watch?v=...`
-- Invalid URLs are ignored (no tab opens).
+- No automatic action is performed on URL change.
+- The extension runs only when you click the toolbar button.
+- Invalid URLs are ignored on click (no tab opens).
