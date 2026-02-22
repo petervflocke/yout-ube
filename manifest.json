@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Dash Redirect",
+  "version": "0.1.0",
+  "description": "Adds a toolbar button that opens the current YouTube watch URL on yout-ube.com.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open current YouTube watch URL on yout-ube.com"
+  }
+}
